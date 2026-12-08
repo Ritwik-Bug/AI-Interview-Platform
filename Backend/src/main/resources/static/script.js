@@ -3,7 +3,7 @@
 // This is a temporary check just to confirm the frontend
 // and backend can actually talk to each other.
 
-const BACKEND_URL = "http://localhost:8080";
+const BACKEND_URL = "https://ai-interview-platform-p85v.onrender.com";
 
 const backendStatus = document.getElementById("backendStatus");
 

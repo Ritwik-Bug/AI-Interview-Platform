@@ -2,7 +2,7 @@
 // present on the page and wires up the matching validation.
 // Submits now go to the real Spring Boot backend.
 
-const BACKEND_URL = "http://localhost:8080";
+const BACKEND_URL = "https://ai-interview-platform-p85v.onrender.com";
 
 
 function showError(inputEl, errorEl, message) {
