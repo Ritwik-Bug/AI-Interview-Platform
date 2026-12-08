@@ -103,11 +103,11 @@ public class GeminiApiClient {
                 lastError = e;
 
                 if (!isRetryable(e.getStatusCode()) || attempt == MAX_ATTEMPTS) {
-                    throw new IllegalStateException(
-                            "Gemini API request failed: " + e.getStatusCode() +
-                                    ". " + describeStatus(e.getStatusCode())
-                    );
-                }
+    throw new IllegalStateException(
+            "Gemini API request failed: " + e.getStatusCode() +
+                    ". Details: " + e.getResponseBodyAsString()
+    );
+}
 
                 sleep(BACKOFF_MILLIS[attempt - 1]);
 
