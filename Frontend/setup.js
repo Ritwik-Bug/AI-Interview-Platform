@@ -23,7 +23,7 @@ const loginBtn =
     document.getElementById("loginBtn");
 
 
-const BACKEND_URL = "http://localhost:8080";
+const BACKEND_URL = "https://ai-interview-platform-p85v.onrender.com";
 
 
 const MAX_FILE_SIZE_BYTES = 5 * 1024 * 1024; // 5MB
