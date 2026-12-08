@@ -1,0 +1,45 @@
+# Java / Maven
+Backend/target/
+*.class
+
+# Node.js
+Frontend/node_modules/
+Frontend/dist/
+Frontend/build/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+application-local.properties
+
+# IDE files
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE settings
+.vscode/
+
+# Java build files
+Backend/target/
+*.class
+
+# Java modernization tool logs
+Backend/.github/modernize/
+
+# Unnecessary Maven-generated files
+Backend/[Help
+Backend/mvn
+
+# Environment files
+.env
+.env.*
+!.env.example
+application-local.properties
