@@ -29,7 +29,7 @@ const exitBtn =
     document.getElementById("exitBtn");
 
 
-const BACKEND_URL = "http://localhost:8080";
+const BACKEND_URL = "https://ai-interview-platform-p85v.onrender.com";
 
 
 // Read what was chosen on the setup screen.
