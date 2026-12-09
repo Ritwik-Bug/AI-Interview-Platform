@@ -70,10 +70,9 @@ getStartedBtn.addEventListener("click", function () {
 
 loginBtn.addEventListener("click", function () {
 
-    window.location.href = "login.html";
+    window.location.href = "Login.html";
 
 });
-
 
 learnMoreBtn.addEventListener("click", function () {
 
