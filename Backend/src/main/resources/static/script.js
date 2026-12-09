@@ -63,7 +63,7 @@ startInterviewBtn.addEventListener("click", function () {
 
 getStartedBtn.addEventListener("click", function () {
 
-    window.location.href = "signup.html";
+    window.location.href = "Signup.html";
 
 });
 
