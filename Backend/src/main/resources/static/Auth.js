@@ -242,7 +242,7 @@ if (signupForm) {
 
                 alert("Account created! Welcome, " + data.name + ".");
 
-                window.location.href = "login.html";
+                window.location.href = "Login.html";
 
             }
         );
